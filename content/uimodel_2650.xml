@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel adoev="2026" csempeMod="MENU" id="2650" info="Bevallás a környezetterhelési díjelőlegről, illetve az éves díjkötelezettségről" mainDocumentId="2650" major="1" minor="0" mukodesiMod="NORMAL" name="2650" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a környezetterhelési díjelőlegről, illetve az éves díjkötelezettségről" webName="2650" webOnell="false">
+<WebUIModel adoev="2026" csempeMod="MENU" id="2650" info="Bevallás a környezetterhelési díjelőlegről, illetve az éves díjkötelezettségről" mainDocumentId="2650" major="2" minor="0" mukodesiMod="NORMAL" name="2650" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Bevallás a környezetterhelési díjelőlegről, illetve az éves díjkötelezettségről" webName="2650" webOnell="false">
     <Form id="2650" name="2650" webDefaultLength="4" webInfo="Bevallás a környezetterhelési díjelőlegről, illetve az éves díjkötelezettségről" webName="2650">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -3600,6 +3600,7 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>316</CalcId>
+            <CalcId>355</CalcId>
             <CalcId>263</CalcId>
             <Msg>AZ Önellenőrzés menüben található mezők csak abban az esetben tölthetők ki, ha a Bevallás jellege mezőben O=Önellenőrzés szerepel. (Hibakód=&lt;M248&gt;)</Msg>
         </Message>
